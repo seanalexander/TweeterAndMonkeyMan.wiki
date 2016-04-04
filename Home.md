@@ -14,5 +14,5 @@ The Tweeter And MonkeyMan wiki.
 
 ##Using crontab to automate capture
      # m h  dom mon dow   command
-     */1  * * * * /home/pi/FTP/DataCollect/tweeter/monkeyman.notweet.py > /tmp/monkeyman.notweet.run
-     */15    * * * * /home/pi/FTP/DataCollect/tweeter/monkeyman.py > /tmp/monkeyman.run
+     */1  * * * * /home/pi/FTP/DataCollect/tweeter/monkeyman.capture.py > /tmp/monkeyman.capture.run
+     */15    * * * * /home/pi/FTP/DataCollect/tweeter/tweeter.tweet.py > /tmp/tweeter.tweet.run
