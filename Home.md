@@ -11,3 +11,8 @@ The Tweeter And MonkeyMan wiki.
 
 ## The PI and Breakout Board
 ![PI 2 and Breakout Board](http://i.imgur.com/I44JeVn.jpg)
+
+##Using crontab to automate capture
+     # m h  dom mon dow   command
+     */1  * * * * /home/pi/FTP/DataCollect/tweeter/monkeyman.notweet.py > /tmp/monkeyman.notweet.run
+     */15    * * * * /home/pi/FTP/DataCollect/tweeter/monkeyman.py > /tmp/monkeyman.run
